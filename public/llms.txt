@@ -1,6 +1,6 @@
 # Orbit by coolLabs
 
-Orbit is an open-source workspace for teams: tasks, docs and chat in one app. Self-host free, or Orbit Cloud at $10 per workspace each month with unlimited members.
+Orbit is an open-source workspace for teams: tasks, docs, chat and mail in one app. Any MCP client, such as Claude, Codex or Grok, can connect to it. Self-host free, or Orbit Cloud at $10 per workspace each month with unlimited members.
 
 ## Product
 - [Orbit](https://orbit.so/)

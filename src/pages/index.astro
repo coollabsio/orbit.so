@@ -34,6 +34,9 @@ import Users from "reicon/icons/Users";
 
 const hero = screenshots[0];
 
+// MCP clients named in the AI section
+const aiClients = ["Claude", "Codex", "Grok", "Cursor", "Any MCP client"];
+
 // what the planned assistant reads before it drafts a reply (AI section)
 const orbitKnows = [
   { icon: DocumentText, label: "Docs and specs" },
@@ -85,12 +88,11 @@ const areas = [
     like: "Gmail and Front",
     icon: Envelope,
     tagline: "One inbox for the team",
-    badge: "Coming soon",
     brand: "#fb7185",
     brandText: "#fda4af",
     description:
-      "A shared inbox for the team, so customer threads live next to the tasks and docs they are about. Mail is the next part of Orbit.",
-    points: ["Shared inbox", "Threads", "Inline replies"],
+      "A shared inbox for the team, so customer threads live next to the tasks and docs they are about. Use your own domain, labels and signatures.",
+    points: ["Shared inbox", "Your own domain", "Labels", "Signatures"],
     shot: "mail",
   },
 ];
@@ -100,7 +102,7 @@ const features = [
     wide: "full",
     icon: MagicStar,
     title: "MCP server for AI clients",
-    html: "Connect Claude, Codex or Grok to your Orbit with built-in OAuth. You choose the workspace and projects, and your AI client reads the tasks it needs.",
+    html: "Connect any AI client: Claude, Codex, Grok, Cursor or any other MCP client. Sign in with built-in OAuth, choose the workspace and projects, and the AI reads the tasks, docs, chat and mail it needs.",
   },
   {
     icon: ListCheck,
@@ -152,7 +154,7 @@ const features = [
     wide: "full",
     icon: Package,
     title: "One binary. SQLite or Postgres.",
-    html: "A Rust server serves the API and the embedded web app from one HTTP listener. Start with one SQLite file, or let several servers share one Postgres database.",
+    html: "A Go server serves the API and the embedded web app from one HTTP listener. Start with one SQLite file, or let several servers share one Postgres database.",
     code: "./orbit serve",
   },
   {
@@ -187,13 +189,13 @@ const features = [
 
 ---
 
-<Layout title="Orbit by coolLabs: tasks, docs and chat in one open-source workspace">
+<Layout title="Orbit by coolLabs: tasks, docs, chat and mail in one open-source workspace">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "Orbit by coolLabs",
     url: "https://orbit.so/",
-    description: "An open-source workspace for teams with tasks, docs and chat. Self-host free, or use Orbit Cloud with unlimited members.",
+    description: "An open-source workspace for teams with tasks, docs, chat and mail. Self-host free, or use Orbit Cloud with unlimited members.",
     applicationCategory: "BusinessApplication",
     operatingSystem: "Linux",
     license: "https://www.apache.org/licenses/LICENSE-2.0",
@@ -270,7 +272,7 @@ const features = [
       Stop switching between five apps
     </h2>
     <p class="mx-auto mt-3 max-w-xl text-sm text-fg-faint">
-      Tasks like Linear, docs like Notion, chat like Slack and Discord, and soon
+      Tasks like Linear, docs like Notion, chat like Slack and Discord, and
       mail like Gmail. One sidebar, one search and one set of members.
     </p>
 
@@ -350,12 +352,18 @@ const features = [
         <div class="flex size-8 items-center justify-center rounded-md bg-orbit/15 ring-1 ring-orbit/40">
           <Icon icon={MagicStar} class="size-4 text-orbit-light" />
         </div>
-        <h3 class="mt-4 text-base font-medium text-fg">Bring your own AI client</h3>
+        <h3 class="mt-4 text-base font-medium text-fg">Use any AI you like</h3>
         <p class="mt-2 text-[13px] leading-5 text-fg-faint">
-          An MCP server with built-in OAuth. Sign in, choose a workspace and
-          projects, and allow access. Your AI client can then read your projects
-          and tasks.
+          Orbit does not lock you to one AI. Connect Claude, Codex, Grok,
+          Cursor or any other MCP client. Sign in with built-in OAuth, choose a
+          workspace and projects, and allow access. Your AI can then read and
+          work with your tasks, docs, chat and mail.
         </p>
+        <div class="mt-3 flex flex-wrap gap-1.5">
+          {aiClients.map((name) => (
+            <span class="rounded-full bg-white/[0.04] px-2.5 py-0.5 text-xs text-fg-dim ring-1 ring-hairline">{name}</span>
+          ))}
+        </div>
         <h3 class="mt-6 text-base font-medium text-fg">A built-in assistant next</h3>
         <p class="mt-2 text-[13px] leading-5 text-fg-faint">
           An assistant inside Orbit that knows every part of your workspace.

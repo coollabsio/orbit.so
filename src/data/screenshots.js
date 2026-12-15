@@ -19,7 +19,7 @@ export const screenshots = [
   shot("chat", "Chat", "Channels", "Channels with code blocks, reactions, mentions and links to your pull requests."),
   shot("chat-thread", "Chat", "Threads", "Keep a discussion in a thread. A reply can also go to the channel."),
   shot("dm", "Chat", "Direct messages", "Talk one to one with a teammate."),
-  shot("mail", "Mail", "Shared inbox", "A shared inbox for the team, next to tasks and docs. Coming soon."),
+  shot("mail", "Mail", "Shared inbox", "A shared inbox for the team, next to tasks and docs."),
   shot("members", "Admin", "Members", "Invite people by email or with a link, and give each one a role."),
   shot("admin", "Admin", "Users", "The root user manages every account on the instance."),
 ];

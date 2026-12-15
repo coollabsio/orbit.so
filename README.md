@@ -13,7 +13,7 @@ Built with Astro, Tailwind CSS v4 and [Reicon](https://www.npmjs.com/package/rei
   </tr>
   <tr>
     <td width="50%"><img src="public/images/screenshots/roadmap.webp" alt="Orbit: Timeline"><br><sub>Timeline</sub></td>
-    <td width="50%"><img src="public/images/screenshots/mail.webp" alt="Orbit: Mail (soon)"><br><sub>Mail (soon)</sub></td>
+    <td width="50%"><img src="public/images/screenshots/mail.webp" alt="Orbit: Mail"><br><sub>Mail</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="public/images/screenshots/detail.webp" alt="Orbit: Task detail"><br><sub>Task detail</sub></td>
