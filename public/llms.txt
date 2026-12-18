@@ -2,6 +2,11 @@
 
 Orbit is an open-source workspace for teams: tasks, docs, chat and mail in one app. Any MCP client, such as Claude, Codex or Grok, can connect to it. Self-host free, or Orbit Cloud at $10 per workspace each month with unlimited members.
 
+## Facts
+- The server is written in Go. It serves the API and the embedded web app from one binary, with SQLite or Postgres.
+- MCP clients connect with OAuth. They can always read tasks. With your approval they can also write tasks, read and write docs and mail, and read chat.
+- Self-hosted backups run hourly or daily once an admin turns them on. Orbit verifies each backup and can store it in S3.
+
 ## Product
 - [Orbit](https://orbit.so/)
 - [Pricing](https://orbit.so/pricing)
