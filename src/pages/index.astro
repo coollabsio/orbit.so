@@ -102,7 +102,7 @@ const features = [
     wide: "full",
     icon: MagicStar,
     title: "MCP server for AI clients",
-    html: "Connect any AI client: Claude, Codex, Grok, Cursor or any other MCP client. Sign in with built-in OAuth, choose the workspace and projects, and the AI reads the tasks, docs, chat and mail it needs.",
+    html: "Connect any AI client: Claude, Codex, Grok, Cursor or any other MCP client. Sign in with built-in OAuth and choose the workspace and projects. The AI can read your tasks. Allow more and it can also write tasks, read and write docs and mail, and read chat.",
   },
   {
     icon: ListCheck,
@@ -356,8 +356,9 @@ const features = [
         <p class="mt-2 text-[13px] leading-5 text-fg-faint">
           Orbit does not lock you to one AI. Connect Claude, Codex, Grok,
           Cursor or any other MCP client. Sign in with built-in OAuth, choose a
-          workspace and projects, and allow access. Your AI can then read and
-          work with your tasks, docs, chat and mail.
+          workspace and projects, and allow access. Your AI can then read your
+          tasks. Turn on more access to let it write tasks, read and write docs
+          and mail, and read chat.
         </p>
         <div class="mt-3 flex flex-wrap gap-1.5">
           {aiClients.map((name) => (
